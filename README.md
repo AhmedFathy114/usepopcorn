@@ -1,16 +1,115 @@
-# React + Vite
+# 🍿 usePopcorn
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+usePopcorn is a React application that allows users to search for movies, view detailed information, and create a personalized watched list with ratings. The app integrates with the OMDb API to fetch movie data and provides a smooth, responsive user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔍 Search movies by title
+- 🎬 View movie details
+- ⭐ Rate watched movies
+- 📋 Build a personal watched list
+- 💾 Persist watched movies using Local Storage
+- ⚡ Dynamic search with real-time API requests
+- 📱 Responsive user interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+
+- React
+- JavaScript (ES6+)
+- Vite
+- CSS
+
+### Libraries
+
+- Font Awesome
+- React FontAwesome
+
+---
+
+## 🧠 React Concepts Used
+
+This project demonstrates several core React concepts, including:
+
+- Functional Components
+- Component Composition
+- Props & State
+- Conditional Rendering
+- Event Handling
+- useState
+- useEffect
+- Custom Hooks
+- Local Storage
+- API Integration
+- Controlled Components
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+│── components/
+│── hooks/
+│── App.jsx
+│── main.jsx
+```
+
+---
+
+## 📚 What I Learned
+
+Through this project I practiced:
+
+- Fetching data from external APIs.
+- Creating reusable Custom Hooks.
+- Managing application state with React Hooks.
+- Persisting data using Local Storage.
+- Building reusable React components.
+- Improving user experience with responsive interfaces.
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/AhmedFathy114/usepopcorn.git
+```
+
+Navigate into the project:
+
+```bash
+cd usepopcorn
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔮 Future Improvements
+
+- User authentication
+- Favorite movies
+- Movie recommendations
+- Pagination
+- Dark mode
+- Watchlist synchronization
+
+---
